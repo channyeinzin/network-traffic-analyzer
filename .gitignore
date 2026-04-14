@@ -1,0 +1,6 @@
+capture.pcap
+*.pcap
+config.py
+.env
+__pycache__/
+*.pyc
